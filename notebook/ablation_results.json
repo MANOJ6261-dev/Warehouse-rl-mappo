@@ -1,0 +1,26 @@
+{
+    "Exp_A_Baseline": {
+        "avg_reward": 1.7464405179955065,
+        "success_rate": 80.0,
+        "collision_rate": 7.08,
+        "avg_steps": 238.64
+    },
+    "Exp_B_WeakPenalty": {
+        "avg_reward": 18.428920326717197,
+        "success_rate": 74.0,
+        "collision_rate": 10.96,
+        "avg_steps": 242.66
+    },
+    "Exp_C_NoParameterSharing": {
+        "avg_reward": -3.1585396550409497,
+        "success_rate": 64.0,
+        "collision_rate": 7.36,
+        "avg_steps": 279.96
+    },
+    "Exp_D_NoCurriculum": {
+        "avg_reward": -284.23999763133,
+        "success_rate": 0.0,
+        "collision_rate": 69.9,
+        "avg_steps": 500.0
+    }
+}

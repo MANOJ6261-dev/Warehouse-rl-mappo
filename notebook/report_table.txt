@@ -1,0 +1,5 @@
+=== FINAL EVALUATION REPORT ===
+Policy          | Mean Reward     | Success %    | Avg Collisions  | Avg Steps
+---------------------------------------------------------------------------
+Random          | -133.8 ± 113.9  | 0.0        % | 39.63           | 500.0
+MAPPO (Trained) | -277.9 ± 660.2  | 76.0       % | 132.53          | 181.5
